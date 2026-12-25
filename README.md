@@ -1,32 +1,32 @@
 
-❤️ Heart Disease Prediction (ML + Streamlit App).
+ Heart Disease Prediction (ML + Streamlit App).
 
 A machine learning–powered web application that predicts Heart Disease Risk using clinical attributes.
 This project supports multiple input formats (CSV, Excel, PDF) and automatically processes patient records to classify:
 
-🟥 HIGH RISK
+ HIGH RISK
 
-🟩 NORMAL RISK
+ NORMAL RISK
 
 This repository includes the trained ML model, preprocessing pipeline, feature scaler, and a complete Streamlit web app.
 
 
-⭐ Overview
+ Overview
 
 Heart disease is one of the world’s leading causes of death. Early identification can save lives.
 This project uses Machine Learning (KNN Classifier) to predict a patient's likelihood of heart disease based on common medical parameters.
 
 The app allows users to upload patient records in multiple file formats. The data is cleaned, transformed, and passed to a trained ML model to produce predictions.
 
-🚀 Features
-🔍 1. Multi-File Support
+ Features
+ 1. Multi-File Support
 You can upload:
 
 CSV
 
 XLSX / XLS (Excel)
 
-🤖 2. Automatic Data Processing
+ 2. Automatic Data Processing
 Missing columns handled
 
 Columns arranged properly
@@ -35,17 +35,17 @@ Data scaled using saved scaler.pkl
 
 Model loaded from KNN_heart.pkl
 
-❤️ 3. ML-Based Prediction
+ 3. ML-Based Prediction
 Model predicts:
 
 1 → HIGH RISK
 
 0 → NORMAL
 
-💾 5. Downloadable Results
+ 5. Downloadable Results
 Output predictions can be downloaded as CSV.
 
-🧠 Technologies Used
+ Technologies Used
 Component	Technology
 Language	Python 3
 ML Model	KNN Classifier
@@ -54,7 +54,7 @@ Numerical Processing	NumPy / Pandas
 Model Saving	Joblib
 Scaling	StandardScaler
 
-📦 Project Structure
+ Project Structure
 graphql
 Copy code
 
@@ -77,12 +77,12 @@ Heart-Disease-Predication/
 └── .gitignore
 
 
-▶️ Running the application
+ Running the application
 bash
 Copy code
 streamlit run app.py
 
-👤 Author
+ Author
 
 Name: Niveditha 
 Project: Heart Disease Risk Prediction (KNN Model)
